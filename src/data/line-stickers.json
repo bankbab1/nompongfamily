@@ -1,7 +1,16 @@
 {
   "authorUrl": "https://store.line.me/stickershop/author/6750228",
-  "syncedAt": "2026-11-30T08:36:47.337Z",
+  "syncedAt": "2026-12-01T02:26:53.759Z",
   "sets": [
+    {
+      "id": "38342219",
+      "title": "นมผง ปุยที่ด่านกระจกฝ้า (A142)",
+      "name": "ปุยที่ด่านกระจกฝ้า",
+      "code": "A142",
+      "series": "A",
+      "url": "https://store.line.me/stickershop/product/38342219/th",
+      "image": "https://stickershop.line-scdn.net/stickershop/v1/product/38342219/LINEStorePC/main.png"
+    },
     {
       "id": "38342211",
       "title": "นมผง เจ้าก้อนโรงอาบแดด (A141)",
