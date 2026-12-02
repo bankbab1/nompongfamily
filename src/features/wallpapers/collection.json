@@ -1,5 +1,493 @@
 [
   {
+    "id": "wp_w16_snowy-station",
+    "slug": "w16-snowy-station",
+    "titleTh": "สถานีรถไฟกลางหิมะ",
+    "titleEn": "Snowy Station",
+    "theme": "W16 · ทริปหมู่บ้านหิมะ",
+    "themeEn": "W16 · Snow Village",
+    "palette": [
+      "#d9e5f5",
+      "#f5eee5",
+      "#bd7772"
+    ],
+    "previewPath": "wallpapers/w16/snowy-station-phone.jpg",
+    "variants": [
+      {
+        "id": "w16-snowy-station-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 494,
+        "assetPath": "wallpapers/w16/snowy-station-phone.jpg"
+      },
+      {
+        "id": "w16-snowy-station-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 466,
+        "assetPath": "wallpapers/w16/snowy-station-tablet-portrait.jpg"
+      },
+      {
+        "id": "w16-snowy-station-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 579,
+        "assetPath": "wallpapers/w16/snowy-station-tablet-landscape.jpg"
+      },
+      {
+        "id": "w16-snowy-station-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 584,
+        "assetPath": "wallpapers/w16/snowy-station-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w16_village-postbox",
+    "slug": "w16-village-postbox",
+    "titleTh": "ตู้ไปรษณีย์ในหมู่บ้าน",
+    "titleEn": "Village Postbox",
+    "theme": "W16 · ทริปหมู่บ้านหิมะ",
+    "themeEn": "W16 · Snow Village",
+    "palette": [
+      "#d9e5f5",
+      "#f5eee5",
+      "#bd7772"
+    ],
+    "previewPath": "wallpapers/w16/village-postbox-phone.jpg",
+    "variants": [
+      {
+        "id": "w16-village-postbox-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 379,
+        "assetPath": "wallpapers/w16/village-postbox-phone.jpg"
+      },
+      {
+        "id": "w16-village-postbox-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 418,
+        "assetPath": "wallpapers/w16/village-postbox-tablet-portrait.jpg"
+      },
+      {
+        "id": "w16-village-postbox-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 480,
+        "assetPath": "wallpapers/w16/village-postbox-tablet-landscape.jpg"
+      },
+      {
+        "id": "w16-village-postbox-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 479,
+        "assetPath": "wallpapers/w16/village-postbox-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w16_little-sled",
+    "slug": "w16-little-sled",
+    "titleTh": "เลื่อนไม้คันจิ๋ว",
+    "titleEn": "Little Sled",
+    "theme": "W16 · ทริปหมู่บ้านหิมะ",
+    "themeEn": "W16 · Snow Village",
+    "palette": [
+      "#d9e5f5",
+      "#f5eee5",
+      "#bd7772"
+    ],
+    "previewPath": "wallpapers/w16/little-sled-phone.jpg",
+    "variants": [
+      {
+        "id": "w16-little-sled-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 373,
+        "assetPath": "wallpapers/w16/little-sled-phone.jpg"
+      },
+      {
+        "id": "w16-little-sled-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 385,
+        "assetPath": "wallpapers/w16/little-sled-tablet-portrait.jpg"
+      },
+      {
+        "id": "w16-little-sled-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 445,
+        "assetPath": "wallpapers/w16/little-sled-tablet-landscape.jpg"
+      },
+      {
+        "id": "w16-little-sled-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 449,
+        "assetPath": "wallpapers/w16/little-sled-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w16_bakery-nap",
+    "slug": "w16-bakery-nap",
+    "titleTh": "งีบหน้าร้านขนมปัง",
+    "titleEn": "Bakery Nap",
+    "theme": "W16 · ทริปหมู่บ้านหิมะ",
+    "themeEn": "W16 · Snow Village",
+    "palette": [
+      "#d9e5f5",
+      "#f5eee5",
+      "#bd7772"
+    ],
+    "previewPath": "wallpapers/w16/bakery-nap-phone.jpg",
+    "variants": [
+      {
+        "id": "w16-bakery-nap-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 505,
+        "assetPath": "wallpapers/w16/bakery-nap-phone.jpg"
+      },
+      {
+        "id": "w16-bakery-nap-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 541,
+        "assetPath": "wallpapers/w16/bakery-nap-tablet-portrait.jpg"
+      },
+      {
+        "id": "w16-bakery-nap-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 616,
+        "assetPath": "wallpapers/w16/bakery-nap-tablet-landscape.jpg"
+      },
+      {
+        "id": "w16-bakery-nap-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 615,
+        "assetPath": "wallpapers/w16/bakery-nap-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w17_paper-boat",
+    "slug": "w17-paper-boat",
+    "titleTh": "เรือกระดาษริมท่า",
+    "titleEn": "Paper Boat",
+    "theme": "W17 · วันเดินเล่นริมคลอง",
+    "themeEn": "W17 · Canal Days",
+    "palette": [
+      "#d3dfcc",
+      "#dbba93",
+      "#f2d0bd"
+    ],
+    "previewPath": "wallpapers/w17/paper-boat-phone.jpg",
+    "variants": [
+      {
+        "id": "w17-paper-boat-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 559,
+        "assetPath": "wallpapers/w17/paper-boat-phone.jpg"
+      },
+      {
+        "id": "w17-paper-boat-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 527,
+        "assetPath": "wallpapers/w17/paper-boat-tablet-portrait.jpg"
+      },
+      {
+        "id": "w17-paper-boat-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 671,
+        "assetPath": "wallpapers/w17/paper-boat-tablet-landscape.jpg"
+      },
+      {
+        "id": "w17-paper-boat-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 662,
+        "assetPath": "wallpapers/w17/paper-boat-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w17_fruit-stall",
+    "slug": "w17-fruit-stall",
+    "titleTh": "ร้านผลไม้ริมคลอง",
+    "titleEn": "Fruit Stall",
+    "theme": "W17 · วันเดินเล่นริมคลอง",
+    "themeEn": "W17 · Canal Days",
+    "palette": [
+      "#d3dfcc",
+      "#dbba93",
+      "#f2d0bd"
+    ],
+    "previewPath": "wallpapers/w17/fruit-stall-phone.jpg",
+    "variants": [
+      {
+        "id": "w17-fruit-stall-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 561,
+        "assetPath": "wallpapers/w17/fruit-stall-phone.jpg"
+      },
+      {
+        "id": "w17-fruit-stall-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 542,
+        "assetPath": "wallpapers/w17/fruit-stall-tablet-portrait.jpg"
+      },
+      {
+        "id": "w17-fruit-stall-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 691,
+        "assetPath": "wallpapers/w17/fruit-stall-tablet-landscape.jpg"
+      },
+      {
+        "id": "w17-fruit-stall-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 692,
+        "assetPath": "wallpapers/w17/fruit-stall-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w17_wooden-bridge",
+    "slug": "w17-wooden-bridge",
+    "titleTh": "สะพานไม้",
+    "titleEn": "Wooden Bridge",
+    "theme": "W17 · วันเดินเล่นริมคลอง",
+    "themeEn": "W17 · Canal Days",
+    "palette": [
+      "#d3dfcc",
+      "#dbba93",
+      "#f2d0bd"
+    ],
+    "previewPath": "wallpapers/w17/wooden-bridge-phone.jpg",
+    "variants": [
+      {
+        "id": "w17-wooden-bridge-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 573,
+        "assetPath": "wallpapers/w17/wooden-bridge-phone.jpg"
+      },
+      {
+        "id": "w17-wooden-bridge-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 538,
+        "assetPath": "wallpapers/w17/wooden-bridge-tablet-portrait.jpg"
+      },
+      {
+        "id": "w17-wooden-bridge-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 694,
+        "assetPath": "wallpapers/w17/wooden-bridge-tablet-landscape.jpg"
+      },
+      {
+        "id": "w17-wooden-bridge-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 675,
+        "assetPath": "wallpapers/w17/wooden-bridge-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w17_canal-evening",
+    "slug": "w17-canal-evening",
+    "titleTh": "พักริมคลองยามเย็น",
+    "titleEn": "Canal Evening",
+    "theme": "W17 · วันเดินเล่นริมคลอง",
+    "themeEn": "W17 · Canal Days",
+    "palette": [
+      "#d3dfcc",
+      "#dbba93",
+      "#f2d0bd"
+    ],
+    "previewPath": "wallpapers/w17/canal-evening-phone.jpg",
+    "variants": [
+      {
+        "id": "w17-canal-evening-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 487,
+        "assetPath": "wallpapers/w17/canal-evening-phone.jpg"
+      },
+      {
+        "id": "w17-canal-evening-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 509,
+        "assetPath": "wallpapers/w17/canal-evening-tablet-portrait.jpg"
+      },
+      {
+        "id": "w17-canal-evening-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 641,
+        "assetPath": "wallpapers/w17/canal-evening-tablet-landscape.jpg"
+      },
+      {
+        "id": "w17-canal-evening-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 634,
+        "assetPath": "wallpapers/w17/canal-evening-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
     "id": "wp_w14_ticket-booth",
     "slug": "w14-ticket-booth",
     "titleTh": "ซุ้มขายตั๋ว",
