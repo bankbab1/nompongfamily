@@ -1,5 +1,493 @@
 [
   {
+    "id": "wp_w18_moon-pebble",
+    "slug": "w18-moon-pebble",
+    "titleTh": "ก้อนหินเรืองแสง",
+    "titleEn": "Moon Pebble",
+    "theme": "W18 · สนามเล่นกลางกาแล็กซี",
+    "themeEn": "W18 · Galaxy Playground",
+    "palette": [
+      "#8b78b1",
+      "#c9c5ed",
+      "#f2c5b8"
+    ],
+    "previewPath": "wallpapers/w18/moon-pebble-phone.jpg",
+    "variants": [
+      {
+        "id": "w18-moon-pebble-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 414,
+        "assetPath": "wallpapers/w18/moon-pebble-phone.jpg"
+      },
+      {
+        "id": "w18-moon-pebble-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 447,
+        "assetPath": "wallpapers/w18/moon-pebble-tablet-portrait.jpg"
+      },
+      {
+        "id": "w18-moon-pebble-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 493,
+        "assetPath": "wallpapers/w18/moon-pebble-tablet-landscape.jpg"
+      },
+      {
+        "id": "w18-moon-pebble-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 480,
+        "assetPath": "wallpapers/w18/moon-pebble-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w18_saturn-picnic",
+    "slug": "w18-saturn-picnic",
+    "titleTh": "ปิกนิกบนดาว",
+    "titleEn": "Saturn Picnic",
+    "theme": "W18 · สนามเล่นกลางกาแล็กซี",
+    "themeEn": "W18 · Galaxy Playground",
+    "palette": [
+      "#8b78b1",
+      "#c9c5ed",
+      "#f2c5b8"
+    ],
+    "previewPath": "wallpapers/w18/saturn-picnic-phone.jpg",
+    "variants": [
+      {
+        "id": "w18-saturn-picnic-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 389,
+        "assetPath": "wallpapers/w18/saturn-picnic-phone.jpg"
+      },
+      {
+        "id": "w18-saturn-picnic-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 433,
+        "assetPath": "wallpapers/w18/saturn-picnic-tablet-portrait.jpg"
+      },
+      {
+        "id": "w18-saturn-picnic-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 473,
+        "assetPath": "wallpapers/w18/saturn-picnic-tablet-landscape.jpg"
+      },
+      {
+        "id": "w18-saturn-picnic-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 464,
+        "assetPath": "wallpapers/w18/saturn-picnic-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w18_comet-ride",
+    "slug": "w18-comet-ride",
+    "titleTh": "ขี่ดาวหาง",
+    "titleEn": "Comet Ride",
+    "theme": "W18 · สนามเล่นกลางกาแล็กซี",
+    "themeEn": "W18 · Galaxy Playground",
+    "palette": [
+      "#8b78b1",
+      "#c9c5ed",
+      "#f2c5b8"
+    ],
+    "previewPath": "wallpapers/w18/comet-ride-phone.jpg",
+    "variants": [
+      {
+        "id": "w18-comet-ride-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 381,
+        "assetPath": "wallpapers/w18/comet-ride-phone.jpg"
+      },
+      {
+        "id": "w18-comet-ride-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 405,
+        "assetPath": "wallpapers/w18/comet-ride-tablet-portrait.jpg"
+      },
+      {
+        "id": "w18-comet-ride-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 462,
+        "assetPath": "wallpapers/w18/comet-ride-tablet-landscape.jpg"
+      },
+      {
+        "id": "w18-comet-ride-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 473,
+        "assetPath": "wallpapers/w18/comet-ride-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w18_stardust-nap",
+    "slug": "w18-stardust-nap",
+    "titleTh": "งีบบนเสี้ยวจันทร์",
+    "titleEn": "Stardust Nap",
+    "theme": "W18 · สนามเล่นกลางกาแล็กซี",
+    "themeEn": "W18 · Galaxy Playground",
+    "palette": [
+      "#8b78b1",
+      "#c9c5ed",
+      "#f2c5b8"
+    ],
+    "previewPath": "wallpapers/w18/stardust-nap-phone.jpg",
+    "variants": [
+      {
+        "id": "w18-stardust-nap-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 353,
+        "assetPath": "wallpapers/w18/stardust-nap-phone.jpg"
+      },
+      {
+        "id": "w18-stardust-nap-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 398,
+        "assetPath": "wallpapers/w18/stardust-nap-tablet-portrait.jpg"
+      },
+      {
+        "id": "w18-stardust-nap-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 448,
+        "assetPath": "wallpapers/w18/stardust-nap-tablet-landscape.jpg"
+      },
+      {
+        "id": "w18-stardust-nap-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 440,
+        "assetPath": "wallpapers/w18/stardust-nap-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w19_piano-hello",
+    "slug": "w19-piano-hello",
+    "titleTh": "เปียโนตัวจิ๋ว",
+    "titleEn": "Piano Hello",
+    "theme": "W19 · ห้องดนตรีตัวจิ๋ว",
+    "themeEn": "W19 · Tiny Music Room",
+    "palette": [
+      "#f3dbc4",
+      "#d5a397",
+      "#c6c9dd"
+    ],
+    "previewPath": "wallpapers/w19/piano-hello-phone.jpg",
+    "variants": [
+      {
+        "id": "w19-piano-hello-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 260,
+        "assetPath": "wallpapers/w19/piano-hello-phone.jpg"
+      },
+      {
+        "id": "w19-piano-hello-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 362,
+        "assetPath": "wallpapers/w19/piano-hello-tablet-portrait.jpg"
+      },
+      {
+        "id": "w19-piano-hello-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 389,
+        "assetPath": "wallpapers/w19/piano-hello-tablet-landscape.jpg"
+      },
+      {
+        "id": "w19-piano-hello-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 410,
+        "assetPath": "wallpapers/w19/piano-hello-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w19_vinyl-afternoon",
+    "slug": "w19-vinyl-afternoon",
+    "titleTh": "ฟังแผ่นเสียงยามบ่าย",
+    "titleEn": "Vinyl Afternoon",
+    "theme": "W19 · ห้องดนตรีตัวจิ๋ว",
+    "themeEn": "W19 · Tiny Music Room",
+    "palette": [
+      "#f3dbc4",
+      "#d5a397",
+      "#c6c9dd"
+    ],
+    "previewPath": "wallpapers/w19/vinyl-afternoon-phone.jpg",
+    "variants": [
+      {
+        "id": "w19-vinyl-afternoon-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 316,
+        "assetPath": "wallpapers/w19/vinyl-afternoon-phone.jpg"
+      },
+      {
+        "id": "w19-vinyl-afternoon-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 320,
+        "assetPath": "wallpapers/w19/vinyl-afternoon-tablet-portrait.jpg"
+      },
+      {
+        "id": "w19-vinyl-afternoon-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 395,
+        "assetPath": "wallpapers/w19/vinyl-afternoon-tablet-landscape.jpg"
+      },
+      {
+        "id": "w19-vinyl-afternoon-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 424,
+        "assetPath": "wallpapers/w19/vinyl-afternoon-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w19_little-drumbeat",
+    "slug": "w19-little-drumbeat",
+    "titleTh": "กลองจิ๋ว",
+    "titleEn": "Little Drumbeat",
+    "theme": "W19 · ห้องดนตรีตัวจิ๋ว",
+    "themeEn": "W19 · Tiny Music Room",
+    "palette": [
+      "#f3dbc4",
+      "#d5a397",
+      "#c6c9dd"
+    ],
+    "previewPath": "wallpapers/w19/little-drumbeat-phone.jpg",
+    "variants": [
+      {
+        "id": "w19-little-drumbeat-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 332,
+        "assetPath": "wallpapers/w19/little-drumbeat-phone.jpg"
+      },
+      {
+        "id": "w19-little-drumbeat-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 363,
+        "assetPath": "wallpapers/w19/little-drumbeat-tablet-portrait.jpg"
+      },
+      {
+        "id": "w19-little-drumbeat-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 399,
+        "assetPath": "wallpapers/w19/little-drumbeat-tablet-landscape.jpg"
+      },
+      {
+        "id": "w19-little-drumbeat-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 414,
+        "assetPath": "wallpapers/w19/little-drumbeat-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
+    "id": "wp_w19_music-box-lullaby",
+    "slug": "w19-music-box-lullaby",
+    "titleTh": "กล่องดนตรีกล่อมนอน",
+    "titleEn": "Music Box Lullaby",
+    "theme": "W19 · ห้องดนตรีตัวจิ๋ว",
+    "themeEn": "W19 · Tiny Music Room",
+    "palette": [
+      "#f3dbc4",
+      "#d5a397",
+      "#c6c9dd"
+    ],
+    "previewPath": "wallpapers/w19/music-box-lullaby-phone.jpg",
+    "variants": [
+      {
+        "id": "w19-music-box-lullaby-phone",
+        "label": "มือถือ",
+        "labelEn": "Phone",
+        "device": "mobile",
+        "width": 852,
+        "height": 1846,
+        "format": "JPG",
+        "sizeKb": 356,
+        "assetPath": "wallpapers/w19/music-box-lullaby-phone.jpg"
+      },
+      {
+        "id": "w19-music-box-lullaby-tablet-portrait",
+        "label": "แท็บเล็ตแนวตั้ง",
+        "labelEn": "Tablet portrait",
+        "device": "tablet",
+        "width": 1086,
+        "height": 1448,
+        "format": "JPG",
+        "sizeKb": 381,
+        "assetPath": "wallpapers/w19/music-box-lullaby-tablet-portrait.jpg"
+      },
+      {
+        "id": "w19-music-box-lullaby-tablet-landscape",
+        "label": "แท็บเล็ตแนวนอน",
+        "labelEn": "Tablet landscape",
+        "device": "tablet",
+        "width": 1448,
+        "height": 1086,
+        "format": "JPG",
+        "sizeKb": 466,
+        "assetPath": "wallpapers/w19/music-box-lullaby-tablet-landscape.jpg"
+      },
+      {
+        "id": "w19-music-box-lullaby-desktop",
+        "label": "คอมพิวเตอร์",
+        "labelEn": "Desktop",
+        "device": "desktop",
+        "width": 1672,
+        "height": 941,
+        "format": "JPG",
+        "sizeKb": 457,
+        "assetPath": "wallpapers/w19/music-box-lullaby-desktop.jpg"
+      }
+    ],
+    "free": true
+  },
+  {
     "id": "wp_w16_snowy-station",
     "slug": "w16-snowy-station",
     "titleTh": "สถานีรถไฟกลางหิมะ",
