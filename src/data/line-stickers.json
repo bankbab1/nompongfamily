@@ -1,7 +1,16 @@
 {
   "authorUrl": "https://store.line.me/stickershop/author/6750228",
-  "syncedAt": "2026-12-05T07:57:57.937Z",
+  "syncedAt": "2026-12-06T07:44:39.626Z",
   "sets": [
+    {
+      "id": "38507255",
+      "title": "นมผง ใจบางแต่ปากกล้า (A163)",
+      "name": "ใจบางแต่ปากกล้า",
+      "code": "A163",
+      "series": "A",
+      "url": "https://store.line.me/stickershop/product/38507255/th",
+      "image": "https://stickershop.line-scdn.net/stickershop/v1/product/38507255/LINEStorePC/main.png"
+    },
     {
       "id": "38498472",
       "title": "นมผง เจ้าก้อนใจใหญ่ (A159)",
